@@ -1,0 +1,7 @@
+project_id = "passo-leve"
+
+# Both functions verify their own credentials before any operation.
+[functions.avisos]
+verify_jwt = false
+[functions.interpretar]
+verify_jwt = false

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.log
+*.local
+*.json.bak
+totalcontrole*.json
+passo-leve-*.json
+public/ocr/
+public/pdf-wasm/
+supabase/.temp/
+.verificacao/
+referencias visuais/
